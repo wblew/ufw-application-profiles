@@ -1,0 +1,4 @@
+[Avahi]
+title=Avahi mDNS/DNS-SD Daemon
+description=Multicast DNS service discovery on UDP port 5353
+ports=5353/udp
